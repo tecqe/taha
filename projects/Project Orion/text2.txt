@@ -1,0 +1,1 @@
+Built around an ESP32 S3 Module, the keyboard natively supports Low latency 2.4Ghz, Bluetooth, and wired connection modes. A custom-engineered bi-directional power architecture allows the keyboard to charge connected devices with the flick of a switch, allowing it to function as a portable battery bank. Firmware was built on KMK. 

@@ -1,0 +1,1 @@
+Project Orion is a custom-engineered low-profile keyboard, built on a custom 4-layer PCB and designed in KiCAD. It has most features found on premium-level keyboards, such as per-key lighting, tri-mode connectivity, and a 1.5’ OLED screen. It also has a novel reverse-charging architecture, allowing the keyboard to act as a power bank while acting as a keyboard. 

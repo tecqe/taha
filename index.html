@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Mobile Navigation Header -->
+    <header id="top-header" class="sticky-header">
+        <div class="header-name">TAHA ZAIDI</div>
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Full-screen Navigation Overlay -->
+    <nav class="nav-overlay">
+        <button class="nav-close" aria-label="Close navigation">&times;</button>
+        <ul class="nav-links">
+            <li><a href="#landing">Home</a></li>
+            <li><a href="#intro">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Landing Section -->
+    <section id="landing" class="landing">
+        <div class="landing-bg">
+            <img src="./landing/landingImage.png" alt="Landing background">
+        </div>
+        <div class="landing-content">
+            <h1 class="hero-title">SHOOT FOR THE MOON</h1>
+        </div>
+        <div class="landing-credits">
+            <p>Image Credit: NASA/Kim Shiflett</p>
+        </div>
+        <nav class="hero-nav">
+            <a href="#intro" class="hero-nav-link">Intro</a>
+            <a href="#projects" class="hero-nav-link">Projects</a>
+            <a href="#resume" class="hero-nav-link">Resume</a>
+            <a href="#contact" class="hero-nav-link">Contact</a>
+        </nav>
+    </section>
+
+    <!-- Name Buffer Section -->
+    <section id="name-buffer" class="name-buffer">
+        <h2 class="name-title">TAHA ZAIDI</h2>
+    </section>
+
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" class="sidebar">
+        <ul class="sidebar-links">
+            <li><a href="#intro" data-section="intro">Intro</a></li>
+            <li><a href="#projects" data-section="projects">Projects</a></li>
+            <li><a href="#resume" data-section="resume">Resume</a></li>
+            <li><a href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Intro Section -->
+    <section id="intro" class="intro">
+        <div class="container">
+            <h2 class="section-title">INTRO</h2>
+            
+            <!-- Block 1: Text Left, Image Right -->
+            <div class="intro-block intro-block-1">
+                <div class="intro-text">
+                    <h3 class="subtitle">WHO AM I?</h3>
+                    <p class="body-text">I'm Taha, a sophomore in ECE. I have experience in everything from KICAD to the lab! I also enjoy playing badminton and working on my many projects in my free time. I'm currently studying at Rutgers NB (sophomore!).</p>
+                </div>
+                <div class="intro-image">
+                    <img src="./intro/image1.png" alt="Intro image 1">
+                </div>
+            </div>
+
+            <!-- Block 2: Image Left, Text Right -->
+            <div class="intro-block intro-block-2">
+                <div class="intro-image">
+                    <img src="./intro/image2.png" alt="Intro image 2">
+                </div>
+                <div class="intro-text">
+                    <h3 class="subtitle">WHAT DO I DO?</h3>
+                    <p class="body-text">placeholder text</p>
+                </div>
+            </div>
+
+            <!-- Block 3: Text Left, Image Right -->
+            <div class="intro-block intro-block-3">
+                <div class="intro-text">
+                    <h3 class="subtitle">[PLACEHOLDER]</h3>
+                    <p class="body-text">[PLACEHOLDER]</p>
+                </div>
+                <div class="intro-image">
+                    <img src="./intro/image3.png" alt="Intro image 3">
+                </div>
+            </div>
+
+            <!-- Block 4: Full Width Text -->
+            <div class="intro-block intro-block-4">
+                <div class="intro-text">
+                    <h3 class="subtitle">[PLACEHOLDER]</h3>
+                    <p class="body-text">[PLACEHOLDER]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <!-- Project Orion -->
+            <div class="project-card">
+                <h3 class="project-title">PROJECT ORION: AN OVERENGINEERED KEYBOARD</h3>
+                <div class="project-content">
+                    <div class="project-image">
+                        <img src="./projects/Project Orion/image1.png" alt="Project Orion">
+                    </div>
+                    <div class="project-details">
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">WHAT IS PROJECT ORION?</h4>
+                            <p class="project-text">Project Orion is a custom-engineered low-profile keyboard, built on a custom 4-layer PCB and designed in KiCAD. It has most features found on premium-level keyboards, such as per-key lighting, tri-mode connectivity, and a 1.5' OLED screen. It also has a novel reverse-charging architecture, allowing the keyboard to act as a power bank while acting as a keyboard.</p>
+                        </div>
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">PROJECT SPECS</h4>
+                            <p class="project-text">Built around an ESP32 S3 Module, the keyboard natively supports Low latency 2.4Ghz, Bluetooth, and wired connection modes. A custom-engineered bi-directional power architecture allows the keyboard to charge connected devices with the flick of a switch, allowing it to function as a portable battery bank. Firmware was built on KMK.</p>
+                        </div>
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">ROADMAP TO V2</h4>
+                            <p class="project-text">V2 For this project will focus on DFM, with a more optimized BOM, migrating switch architecture to Gateron KS-33 for better keycap compatibility, and firmware refinement, possibly switching to ZMK for a more polished keyboard experience.</p>
+                        </div>
+                        <a href="https://github.com/tecqe/Project-Orion" target="_blank" class="btn btn-github">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Robotic Arm -->
+            <div class="project-card">
+                <h3 class="project-title">ROBOTIC ARM</h3>
+                <div class="project-content project-content-alt">
+                    <div class="project-details">
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">[PLACEHOLDER]</h4>
+                            <p class="project-text">[PLACEHOLDER]</p>
+                        </div>
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">[PLACEHOLDER]</h4>
+                            <p class="project-text">[PLACEHOLDER]</p>
+                        </div>
+                        <div class="project-subsection">
+                            <h4 class="project-subtitle">[PLACEHOLDER]</h4>
+                            <p class="project-text">[PLACEHOLDER]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">RESUME</h2>
+            <div class="resume-cta">
+                <a href="./resume/resume.pdf" target="_blank" class="btn btn-resume">View Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <p>RUTGERS EMAIL: <a href="mailto:taz30@scarletmail.rutgers.edu">taz30@scarletmail.rutgers.edu</a></p>
+                <p>LINKEDIN: <a href="https://www.linkedin.com/in/taha-zaidi-10390731b/" target="_blank">https://www.linkedin.com/in/taha-zaidi-10390731b/</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

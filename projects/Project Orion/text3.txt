@@ -1,0 +1,1 @@
+V2 For this project will focus on DFM, with a more optimized BOM, migrating switch architecture to Gateron KS-33 for better keycap compatibility, and firmware refinement, possibly switching to ZMK for a more polished keyboard experience.
